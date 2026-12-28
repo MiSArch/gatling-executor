@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.1.10"
+    kotlin("jvm") version "2.5.0"
     id("io.gatling.gradle") version "3.13.5"
 }
 
