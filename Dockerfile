@@ -1,11 +1,11 @@
-FROM gradle:jdk21 AS server-build
+FROM gradle:9.9.4-jdk21 AS server-build
 WORKDIR /app
 ADD gatling-server .
 ARG module
 RUN gradle clean build
 
 
-FROM gradle:jdk21 AS test-build
+FROM gradle:9.9.4-jdk21 AS test-build
 # TODO this does not really work yet the build is not preserved
 WORKDIR /gatling
 COPY gatling-test/src/ ./src
